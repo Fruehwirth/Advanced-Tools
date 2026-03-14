@@ -1,0 +1,19 @@
+{
+  "name": "advanced-tools",
+  "version": "1.0.0",
+  "description": "Central hub for Obsidian tweaks and enhancements",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": ["obsidian"],
+  "author": "fruehwirth",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.19.0",
+    "obsidian": "latest",
+    "tslib": "^2.6.0",
+    "typescript": "^5.3.0"
+  }
+}

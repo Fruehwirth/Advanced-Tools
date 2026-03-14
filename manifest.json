@@ -1,0 +1,9 @@
+{
+  "id": "advanced-tools",
+  "name": "Advanced Tools",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Central hub for Obsidian tweaks and enhancements. Toggle individual features on and off.",
+  "author": "fruehwirth",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,13 @@
+/* Reload Button - match native nav button style */
+.at-reload-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--icon-color);
+  opacity: var(--icon-opacity);
+}
+
+.at-reload-btn svg {
+  width: 15px;
+  height: 15px;
+}
